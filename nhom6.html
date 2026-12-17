@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiệm Hoa Mùa Xuân</title>
+</head>
+<body>
+    <header>
+        <h1>Tiệm hoa mùa xuân</h1>
+        <nav>
+            <ul>
+                <li><a href="#trang-chu">Trang chủ</a></li>
+                <li><a href="#mau-hoa">Mẫu hoa</a></li>
+                <li><a href="#dat-hoa">Đặt hoa</a></li>
+                <li><a href="#thong-tin">Thông tin giao hàng</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="mau-hoa">
+            <h2>Mẫu hoa theo dịp</h2>
+            <p>KHách hàng có thể kham khảo trước các mẫu hoa thiết kế sẵn theo từng dịp đặc biệt.</p>
+            <ul>
+                <li><strong>Hoa sinh nhật:</strong> Bó hướng dương rạng rỡ, giỏ hồng pastel ngọt ngào.</li>
+                <li><strong>Hoa khai trương:</strong> Kệ hoa đồng tiền đỏ, lẵng lan hồ điệp chúc mừng.</li>
+                <li><strong>Hoa kỷ niệm & Tình yêu:</strong> Bó hồng đỏ Ecuador, hộp hoa baby trắng.</li>
+                <li><strong>Hoa chia buồn:</strong> Vòng hoa cúc trắng, kệ hoa lan tím trang trọng.</li>
+            </ul>
+        </section>
+        <form action="/dat-hoa" method="post">
+          <p>
+            <label for="dip-tang">Chọn dịp tặng hoa</label>
+            <select id="dip-tang" name="dip_tang" required>
+              <option value="sinh_nhat">Hoa sinh nhật</option>
+              <option value="khai_truong">Hoa khai trương</option>
+              <option value="ky_niem">Hoa kỷ niệm / Tình yêu</option>
+              <option value="chia_buon">Hoa chia buồn</option>
+            </select>
+          </p>
+          <p>
+            <label for="ten-nguoi-gui">Họ tên người gửi</label>
+            <input type="text" id="ten-nguoi-gui" name="ten_nguoi_gui" required>
+          </p>
+
+          <p>
+            <input type="checkbox" id="giau-ten" name="giau_ten" value="co">
+            <label for="giau-ten">Giấu tên người gửi (Tặng ẩn danh trên thiệp)</label>
+          </p>
+
+          <p>
+            <label for="sdt-nguoi-gui">Số điện thoại người gửi</label>
+            <input type="tel" id="sdt-nguoi-gui" name="sdt_nguoi_gui" pattern="0[0-9]{9}" maxlength="10" required>
+          </p>
+
+          <p>
+            <label for="ten-nguoi-nhan">Họ tên người nhận</label>
+            <input type="text" id="ten-nguoi-nhan" name="ten_nguoi_nhan" required>
+          </p>
+
+          <p>
+            <label for="sdt-nguoi-nhan">Số điện thoại người nhận</label>
+            <input type="tel" id="sdt-nguoi-nhan" name="sdt_nguoi_nhan" pattern="0[0-9]{9}" maxlength="10" required>
+          </p>
+
+          <p>
+            <label for="dia-chi">Địa chỉ giao hoa</label>
+            <input type="text" id="dia-chi" name="dia_chi" required>
+          </p>
+
+          <p>
+            <label for="ngay-giao">Ngày giao hoa</label>
+            <input type="date" id="ngay-giao" name="ngay_giao" required>
+          </p>
+
+          <p>
+            <label for="loi-chuc">Lời chúc trên thiệp (tối đa 150 ký tự)</label><br>
+            <textarea id="loi-chuc" name="loi_chuc" rows="4" cols="40" maxlength="150" placeholder="Nhập lời chúc ngắn gọn để in vừa tấm thiệp..."></textarea>
+          </p>
+
+          <button type="submit">Gửi đơn đặt hoa</button>
+          <button type="reset">Nhập lại</button>
+
+        </form>
+    <aside>
+      <h2>Lưu ý khi đặt hoa</h2>
+      <ul>
+        <li>Kiểm tra kỹ địa chỉ và số điện thoại người nhận trước khi gửi đơn.</li>
+        <li>Lời chúc trên thiệp giới hạn tối đa 150 ký tự để đảm bảo thẩm mỹ khi in.</li>
+        <li>Nếu chọn tặng ẩn danh, tiệm vẫn giữ SĐT người gửi để xác nhận đơn hàng.</li>
+      </ul>
+    </aside>
+
+    <footer>
+      <p id="lien-he">Tiệm hoa Mùa Xuân – Nhận đặt và giao hoa tận nơi từ 7 giờ đến 21 giờ hằng ngày.</p>
+    </footer>
+
+        </section>
+    </main>
+</body>
+</html>
