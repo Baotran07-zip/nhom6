@@ -1,33 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="vi">
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tiệm Hoa Mùa Xuân</title>
-</head>
-<body>
+    <title>Tiệm hoa Mùa Xuân</title>
+  </head>
+  <body>
     <header>
-        <h1>Tiệm hoa mùa xuân</h1>
-        <nav>
-            <ul>
-                <li><a href="#trang-chu">Trang chủ</a></li>
-                <li><a href="#mau-hoa">Mẫu hoa</a></li>
-                <li><a href="#dat-hoa">Đặt hoa</a></li>
-                <li><a href="#thong-tin">Thông tin giao hàng</a></li>
-            </ul>
-        </nav>
+      <p>Tiệm hoa Mùa Xuân</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="#mau-hoa">Mẫu hoa theo dịp</a></li>
+          <li><a href="#dat-hoa">Đặt giao hoa</a></li>
+          <li><a href="#lien-he">Thông tin giao hàng</a></li>
+        </ul>
+      </nav>
     </header>
+
     <main>
-        <section id="mau-hoa">
-            <h2>Mẫu hoa theo dịp</h2>
-            <p>KHách hàng có thể kham khảo trước các mẫu hoa thiết kế sẵn theo từng dịp đặc biệt.</p>
-            <ul>
-                <li><strong>Hoa sinh nhật:</strong> Bó hướng dương rạng rỡ, giỏ hồng pastel ngọt ngào.</li>
-                <li><strong>Hoa khai trương:</strong> Kệ hoa đồng tiền đỏ, lẵng lan hồ điệp chúc mừng.</li>
-                <li><strong>Hoa kỷ niệm & Tình yêu:</strong> Bó hồng đỏ Ecuador, hộp hoa baby trắng.</li>
-                <li><strong>Hoa chia buồn:</strong> Vòng hoa cúc trắng, kệ hoa lan tím trang trọng.</li>
-            </ul>
-        </section>
+      <section id="mau-hoa">
+        <h2>Mẫu hoa theo dịp</h2>
+        <p>Khách hàng có thể tham khảo trước các mẫu hoa thiết kế sẵn theo từng dịp đặc biệt:</p>
+        <ul>
+          <li><strong>Hoa sinh nhật:</strong> Bó hướng dương rạng rỡ, giỏ hồng pastel ngọt ngào.</li>
+          <li><strong>Hoa khai trương:</strong> Kệ hoa đồng tiền đỏ, lẵng lan hồ điệp chúc mừng.</li>
+          <li><strong>Hoa kỷ niệm & Tình yêu:</strong> Bó hồng đỏ Ecuador, hộp hoa baby trắng.</li>
+          <li><strong>Hoa chia buồn:</strong> Vòng hoa cúc trắng, kệ hoa lan tím trang trọng.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h1 id="dat-hoa">Đặt giao hoa tận nơi</h1>
+        <p>Vui lòng điền đầy đủ thông tin người nhận và địa chỉ để tiệm giao hoa đúng hẹn.</p>
+
         <form action="/dat-hoa" method="post">
           <p>
             <label for="dip-tang">Chọn dịp tặng hoa</label>
@@ -38,6 +44,7 @@
               <option value="chia_buon">Hoa chia buồn</option>
             </select>
           </p>
+
           <p>
             <label for="ten-nguoi-gui">Họ tên người gửi</label>
             <input type="text" id="ten-nguoi-gui" name="ten_nguoi_gui" required>
@@ -80,9 +87,10 @@
 
           <button type="submit">Gửi đơn đặt hoa</button>
           <button type="reset">Nhập lại</button>
-
         </form>
-    </section>
+      </section>
+    </main>
+
     <aside>
       <h2>Lưu ý khi đặt hoa</h2>
       <ul>
@@ -95,6 +103,5 @@
     <footer>
       <p id="lien-he">Tiệm hoa Mùa Xuân – Nhận đặt và giao hoa tận nơi từ 7 giờ đến 21 giờ hằng ngày.</p>
     </footer>
-    </main>
-</body>
+  </body>
 </html>
